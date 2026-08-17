@@ -1,4 +1,5 @@
 
+
 # HF-MODEL-TOOL
 
 [![CI/CD Pipeline](https://github.com/Chen-zexi/hf-model-tool/actions/workflows/ci.yml/badge.svg)](https://github.com/Chen-zexi/hf-model-tool/actions/workflows/ci.yml)
@@ -219,7 +220,7 @@ hf_model_tool/
 
 ### Requirements
 - Python ≥ 3.7
-- Dependencies: `rich`, `inquirer`, `html2text`
+- Dependencies: `rich`, `inquirer`, `html2text`, and `importlib-metadata` for Python < 3.8
 
 ### Logging
 Application logs are written to `~/.hf-model-tool.log` for debugging and monitoring.
@@ -238,6 +239,3 @@ We welcome contributions from the community! Please feel free to:
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-
-
